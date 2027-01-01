@@ -1,11 +1,20 @@
-# nexora-saas-implementation
-End-to-end SaaS implementation and customer success simulation using HubSpot CRM, covering onboarding, stakeholder management, adoption analytics and value realisation.
-
 # Nexora | SaaS Implementation & Customer Success
 
 > An end-to-end SaaS implementation and customer success simulation built using HubSpot CRM.
 
 ## Project Overview
+This project demonstrates the practical application of SaaS implementation, customer onboarding, stakeholder management and customer success methodologies across the post-sales customer lifecycle using HubSpot CRM in a simulated business environment.
+
+## Project Documentation
+
+| Section | Description |
+|---|---|
+| [01 — Sales-to-CS Handover](./01-sales-to-cs-handover) | Commercial agreement, business objectives and implementation scope |
+| [02 — Stakeholder Management](./02-stakeholder-management) | Stakeholder mapping and communication strategy |
+| [03 — Implementation Plan](./03-implementation-plan) | Implementation roadmap, milestones and dependencies |
+| [04 — Customer Success Plan](./04-customer-success-plan) | Hypercare, adoption, customer health and retention strategy |
+| [05 — Adoption & ROI Analysis](./05-adoption-and-roi-analysis) | Simulated performance metrics and financial analysis |
+| [06 — HubSpot Practical Evidence](./06-hubspot-screenshots) | Screenshots of hands-on CRM work |
 
 This project demonstrates the practical application of SaaS implementation, customer onboarding, stakeholder management and customer success methodologies across the post-sales customer lifecycle.
 
@@ -90,7 +99,13 @@ This project demonstrates the practical application of SaaS implementation, cust
 
 ## Project Status
 
-HubSpot CRM setup and implementation planning completed. Supporting project documentation is being developed.
+Completed — HubSpot CRM simulation, implementation planning,
+customer success strategy, analytical modelling and supporting
+portfolio documentation.
+
+All implementation activities and customer outcomes are simulated.
+
+
 
 ## Disclaimer
 
